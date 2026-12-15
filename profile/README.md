@@ -1,6 +1,6 @@
 # lopsticles
 
-[**Projekt Eden**](https://github.com/lopsticles/project-eden) · [Finanzrechner für die Beratung](#finanzrechner-für-die-beratung)
+[**Projekt Eden**](https://github.com/lopsticles/project-eden) · [Finanzrechner für die Beratung](#finanzrechner-für-die-beratung) · [**Spurlos**](https://github.com/lopsticles/spurlos)
 
 ## Projekt Eden – ein Dorf voller KI-Bewohner
 
@@ -37,5 +37,15 @@ Die Repositories enthalten den Rechenkern der Online-Rechner – dieselben Funkt
 mit Fundstellen im Code und automatisierten Tests gegen die Normen.
 
 Fehler gefunden oder neue Rechengrößen erschienen? Gern als Issue im jeweiligen Repository.
+
+## Spurlos – ein Videoeditor, der nichts zurücklässt
+
+Wer ein Handyvideo schneidet, hinterlässt meist mehr als das fertige Video: Vorschaubilder im Windows-Cache, Einträge unter „Zuletzt verwendet“, Zwischendateien und im Export oft noch den GPS-Ort. **Spurlos** schreibt genau eine Datei auf die Platte, das fertige Video. Vorschau und Filmstreifen entstehen nur im Arbeitsspeicher, das Programm enthält keinen Netzwerkcode, und Metadaten der Quellen bleiben draußen.
+
+Schnitt, Tonspuren, Farbe, Tempo, Bild-in-Bild, Texte und Übergänge; Export als H.264, HEVC oder AV1 mit Hardware-Kodierung, auch für Handy-HDR.
+
+**[Herunterladen · Windows](https://github.com/lopsticles/spurlos/releases/tag/v0.3.0)** · [Quellcode](https://github.com/lopsticles/spurlos)
+
+Portabel für Windows 10/11: entpacken und starten, keine Installation.
 
 <sub>Alle Angaben ohne Gewähr · keine Rechts-, Steuer- oder Anlageberatung · Impressum auf <a href="https://lopsticles.com/">lopsticles.com</a></sub>
