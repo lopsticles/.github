@@ -1,4 +1,18 @@
-# lopsticles – Finanzrechner für die Beratung
+# lopsticles
+
+[**Projekt Eden**](https://github.com/lopsticles/project-eden) · [Finanzrechner für die Beratung](#finanzrechner-für-die-beratung)
+
+## Projekt Eden – ein Dorf voller KI-Bewohner
+
+Wer baut die Scheune, wenn alle zuerst ein eigenes Haus wollen? In **Projekt Eden** teilen sich die Bewohner einen Steinbruch, verhandeln über Ressourcen und stimmen über Regeln ab. Du entscheidest, welche Sprachmodelle sie steuern, und beobachtest das Dorf in 2D oder 3D.
+
+**[▶ Film ansehen · 46 Sekunden](https://lopsticles.github.io/project-eden/#film)** · **[Beta herunterladen](https://github.com/lopsticles/project-eden/releases/tag/v1.0.0-beta.1)** · [Quellcode](https://github.com/lopsticles/project-eden) · [KI einrichten](https://github.com/lopsticles/project-eden/blob/main/docs/modelle-einbinden.md)
+
+[![Projekt Eden – Blick auf das Dorf am Fluss. Zur Projektseite mit Film](https://raw.githubusercontent.com/lopsticles/project-eden/gh-pages/hero.webp)](https://lopsticles.github.io/project-eden/)
+
+Für Windows, Linux und den eigenen Server. Zum Ausprobieren kannst du das Dorf auch ohne KI und ohne API-Schlüssel starten.
+
+## Finanzrechner für die Beratung
 
 Kostenlose Online-Rechner rund um **Altersvorsorge, Absicherung und Finanzierung in Deutschland**.
 Entwickelt für Beratungsgespräche, frei nutzbar für alle: Alles wird im Browser gerechnet,
