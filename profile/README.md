@@ -44,7 +44,7 @@ Wer ein Handyvideo schneidet, hinterlässt meist mehr als das fertige Video: Vor
 
 Schnitt, Tonspuren, Farbe, Tempo, Bild-in-Bild, Texte und Übergänge; Export als H.264, HEVC oder AV1 mit Hardware-Kodierung, auch für Handy-HDR.
 
-**[Herunterladen · Windows](https://github.com/lopsticles/spurlos/releases/tag/v0.3.0)** · [Quellcode](https://github.com/lopsticles/spurlos)
+**[Herunterladen · Windows](https://github.com/lopsticles/spurlos/releases/latest)** · [Quellcode](https://github.com/lopsticles/spurlos)
 
 Portabel für Windows 10/11: entpacken und starten, keine Installation.
 
