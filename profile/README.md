@@ -40,11 +40,13 @@ Fehler gefunden oder neue Rechengrößen erschienen? Gern als Issue im jeweilige
 
 ## Spurlos – ein Videoeditor, der nichts zurücklässt
 
+[![Spurlos – Erklärvideo ansehen (1:08)](spurlos-erklaervideo.jpg)](https://github.com/lopsticles/spurlos/releases/download/v0.3.1/Spurlos-Erklaervideo.mp4)
+
 Wer ein Handyvideo schneidet, hinterlässt meist mehr als das fertige Video: Vorschaubilder im Windows-Cache, Einträge unter „Zuletzt verwendet“, Zwischendateien und im Export oft noch den GPS-Ort. **Spurlos** schreibt genau eine Datei auf die Platte, das fertige Video. Vorschau und Filmstreifen entstehen nur im Arbeitsspeicher, das Programm enthält keinen Netzwerkcode, und Metadaten der Quellen bleiben draußen.
 
 Schnitt, Tonspuren, Farbe, Tempo, Bild-in-Bild, Texte und Übergänge; Export als H.264, HEVC oder AV1 mit Hardware-Kodierung, auch für Handy-HDR.
 
-**[Herunterladen · Windows](https://github.com/lopsticles/spurlos/releases/latest)** · [Quellcode](https://github.com/lopsticles/spurlos)
+**[Herunterladen · Windows](https://github.com/lopsticles/spurlos/releases/latest)** · [Quellcode](https://github.com/lopsticles/spurlos) · [Erklärvideo](https://github.com/lopsticles/spurlos/releases/download/v0.3.1/Spurlos-Erklaervideo.mp4)
 
 Portabel für Windows 10/11: entpacken und starten, keine Installation.
 
